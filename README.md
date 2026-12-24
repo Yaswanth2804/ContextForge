@@ -1,4 +1,4 @@
-# RAG Knowledge Base
+# ContextForge – AI-Powered Knowledge Retrieval & Conversational Search
 
 React 18, TypeScript and Vite provide the browser client. NestJS serves the API and runs a Bull worker in the same process. PostgreSQL holds accounts, workspace memberships, chat history and document chunks. Redis queues jobs. Uploaded originals stay in the backend upload directory.
 
@@ -40,7 +40,7 @@ Install Node.js 22, npm, Git and Docker Compose v2. Start Docker and make sure p
 ### 1. Clone and configure
 
 ~~~sh
-git clone https://github.com/Yaswanth2804/rag-knowledge-base.git
+git clone https://github.com/Yaswanth2804/ContextForge.git
 cd rag-knowledge-base
 node -e "require('node:fs').copyFileSync('backend/.env.example','backend/.env',require('node:fs').constants.COPYFILE_EXCL)"
 ~~~
