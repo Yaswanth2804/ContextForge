@@ -1,0 +1,14 @@
+{
+  "name": "rag-knowledge-base",
+  "private": true,
+  "scripts": {
+    "setup": "npm ci --prefix backend && npm ci --prefix frontend && npm --prefix backend run prisma:generate",
+    "infra": "docker compose --env-file backend/.env up -d --wait",
+    "stop": "docker compose --env-file backend/.env stop",
+    "migrate": "npm --prefix backend run prisma:deploy",
+    "api": "npm --prefix backend run start:dev",
+    "web": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend test -- --runInBand && npm --prefix frontend run typecheck"
+  }
+}
